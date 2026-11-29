@@ -31,3 +31,9 @@ You can also run it with the Live Server extension in VS Code.
 - `index.html` - Page structure and Goku card content
 - `style.css` - Card layout, colors, hover effect, and animations
 - `goku-removebg-preview.png` - Goku image used in the card
+
+
+## Here is a demo of my project:
+https://github.com/user-attachments/assets/7f91b483-6c7b-41fc-97af-2d87adb6aef7
+
+
